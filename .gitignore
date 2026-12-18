@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.local
+*.env
+
+# Model weights & runtime database/uploads (protect model files and runtime data)
+backend/models/*.pth
+backend/models/*.pt
+backend/data/
+*.db
+*.sqlite3
+
+# Build artifacts
+frontend/dist/
+.pytest_cache/
+.coverage
